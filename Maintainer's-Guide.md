@@ -1,3 +1,18 @@
+## Development Workflow
+
+1. **Every commit has to refer to an associated issue**.
+Rationale: Commit message is immutable and context-less. If there is an inaccurate information, the referred issue can be updated with new details. The issue may  provide additional background on the specific implementation.
+
+2. **The commit history should be linear**. Rationale: Parser is a complicated project and a linear history facilitates better troubleshooting of a feature or performance regression. **Note**: this means that the green `Merge` button on Github interface should not be used.
+
+3. **Every commit should not regress the quality metrics**. Rationale: It is time consuming to fix a regressed code style, code complexity, linting rules, and code coverage at a later time.
+
+Some implications for the contributors:
+
+  * A pull request contains a commit that does not refer to an issue. Action: ask the contributor to file an issue.
+  * A feature branch on a pull request might be outdated. Action: request the contributor to rebase the branch.
+  * A pull request fails Travis CI's check of quality metrics. Action: remind the contributor to fix the regression.
+
 ## Proposing a Language Feature For Inclusion
 
  All language additions should come with a tracking issue following its progress. The issue should of the following format:
