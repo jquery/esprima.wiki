@@ -5,4 +5,4 @@ parser written in ECMAScript (also popularly known as
 Esprima is created and maintained by [Ariya Hidayat](http://twitter.com/ariyahidayat),
 with the help of [many contributors](https://github.com/jquery/esprima/contributors).
 
-[Maintainer's Guide](maintainers-guide)
+[Maintainer's Guide](Maintainer's-guide)
