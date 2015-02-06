@@ -1,5 +1,3 @@
-# Maintainer's Guide
-
 ## Proposing a Language Feature For Inclusion
 
  All language additions should come with a tracking issue following its progress. The issue should of the following format:
