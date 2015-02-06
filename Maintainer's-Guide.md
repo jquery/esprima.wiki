@@ -30,3 +30,11 @@ Some implications for the contributors:
  - [ ] Fix Issue #123
  - [ ] Land Dependent Example Feature
 ```
+
+## Branch Management
+
+The `master` branch is the active development branch. It is **unstable**. It carries the version number ending with `-dev`, e.g. `2.1.0-dev`.
+
+The release branch, e.g. `2.0`, is the stable branch for a given release. It will receive fixes for critical defects. There should not be any feature development in this branch. The release branch will form the basis for the initial and subsequent patch releases, e.g. `2.0` is the home for `2.0.0`, `2.0.1`, and so on. Every patch release will be tagged accordingly.
+
+The `harmony` branch is special. It contains experimental language features, particularly of a future version of ECMAScript. Some features may be ported to the `master` branch.
