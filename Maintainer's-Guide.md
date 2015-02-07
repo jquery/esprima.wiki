@@ -39,6 +39,12 @@ Some implications for the contributors:
  - [ ] Land Dependent Example Feature
 ```
 
+Additional considerations:
+
+  * Browser implementation. Does any browser support this and how is it represented?
+  * Impact on the tokenizer. The pure tokenizer may need some tweaks to support the new syntax.
+  * Performance implication. While an overhead is expected as the parser grows, the uptake needs to be carefully monitored.
+
 ## Branch Management
 
 The `master` branch is the active development branch. It is **unstable**. It carries the version number ending with `-dev`, e.g. `2.1.0-dev`.
