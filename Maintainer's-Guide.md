@@ -11,7 +11,7 @@ Closes #123
 Refs #456
 ```
 
-2. **The commit history should be linear**. Rationale: Parser is a complicated project and a linear history facilitates better troubleshooting of a feature or performance regression. **Note**: this means that the green `Merge` button on Github interface should not be used. It also means that when landing pull requests, the commit message should be augmented to say "Closes #<pull request number>". This ensures that the linear history has contextual information from both the bug tracker and from any relevant discussion in the pull request, and that the pull and the issue are automatically closed when the commit it pushed up to Github.
+2. **The commit history should be linear**. Rationale: Parser is a complicated project and a linear history facilitates better troubleshooting of a feature or performance regression. **Note**: this means that the green `Merge` button on Github interface should not be used. It also means that when landing pull requests, the commit message should be augmented to say `Closes #<pull request number>`. This ensures that the linear history has contextual information from both the bug tracker and from any relevant discussion in the pull request, and that the pull and the issue are automatically closed when the commit it pushed up to Github.
 
 3. **Every commit should not regress the quality metrics**. Rationale: It is time consuming to fix a regressed code style, code complexity, linting rules, and code coverage at a later time.
 
