@@ -31,7 +31,7 @@ Some implications for the contributors:
  ```
  ## BNF: <BNF description of feature from the spec>
  ## Spec: <link to the spec>
- ## Remaining Task:
+ ## Remaining Tasks:
  - [ ] Example Task 1
  - [ ] Example Task 2
  - [ ] Example Task 3
