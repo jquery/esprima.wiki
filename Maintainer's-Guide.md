@@ -15,11 +15,14 @@ Refs #456
 
 3. **Every commit should not regress the quality metrics**. Rationale: It is time consuming to fix a regressed code style, code complexity, linting rules, and code coverage at a later time.
 
+4. **Every commit must be contributed by an author who has signed the CLA***. Rationale: Properly licensed code is a must. http://contribute.jquery.org/CLA/
+
 Some implications for the contributors:
 
   * A pull request contains a commit that does not refer to an issue. Action: ask the contributor to file an issue.
   * A feature branch on a pull request might be outdated. Action: request the contributor to rebase the branch.
   * A pull request fails Travis CI's check of quality metrics. Action: remind the contributor to fix the regression.
+  * A pull request fails the CLA check. Action: remind the contributor to sign the CLA.
 
 ## Proposing a Language Feature For Inclusion
 
