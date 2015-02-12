@@ -6,3 +6,4 @@ Esprima is created and maintained by [Ariya Hidayat](http://twitter.com/ariyahid
 with the help of [many contributors](https://github.com/jquery/esprima/contributors).
 
 [Maintainer's Guide](Maintainer's-guide)
+[Deviations from ESTree](Deviations-from-ESTree)
