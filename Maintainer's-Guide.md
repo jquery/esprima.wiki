@@ -54,6 +54,7 @@ Additional considerations:
   * Browser implementation. Does any browser support this and how is it represented?
   * Impact on the tokenizer. The pure tokenizer may need some tweaks to support the new syntax.
   * Performance implication. While an overhead is expected as the parser grows, the uptake needs to be carefully monitored.
+  * Error messages. We try to align as much as possible to the same error messages produced by V8 (because Node.js is using V8). Check V8's [messages.js](https://chromium.googlesource.com/v8/v8.git/+/master/src/messages.js).
 
 ## Branch Management
 
