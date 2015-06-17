@@ -26,3 +26,19 @@ Check some downstream projects, i.e. drop in the fresh version and see if their 
   * [Istanbul](https://github.com/gotwarlost/istanbul)
   * [JSCS](https://github.com/jscs-dev/node-jscs)
   * [escomplex-js](https://github.com/philbooth/escomplex-js)
+
+## Make it available
+
+Tag the code:
+```
+git checkout master
+git tag -a 2.3.0 -m 'Version 2.3.0'
+git push upstream 2.3.0
+```
+
+Publish to [npmjs](npmjs.org/package/esprima):
+```
+npm publish
+```
+
+Update the website [esprima.org](http://esprima.org). It is just a Github page. Therefore, simple replace `esprima.js` in the `gh-pages` branch with a fresh one.
