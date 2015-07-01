@@ -22,10 +22,12 @@ Compare the performance with the previous release. This is typically done using 
 
 Document the performance numbers on the meta ticket ([example](https://github.com/jquery/esprima/issues/1189#issuecomment-112349028)).
 
-Check some downstream projects, i.e. drop in the fresh version and see if their tests still pass. Some useful projects to test:
-  * [Istanbul](https://github.com/gotwarlost/istanbul)
-  * [JSCS](https://github.com/jscs-dev/node-jscs)
-  * [escomplex-js](https://github.com/philbooth/escomplex-js)
+Check some downstream projects:
+
+```
+rm -rf downstream
+npm run downstream
+```
 
 ## Make it available
 
