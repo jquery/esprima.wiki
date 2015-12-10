@@ -3,8 +3,8 @@
 ## Create a meta ticket
 
 This is to track the release activities, document any issues and other related information. Typically, it is a checklist of things to do. For a good reference, see the past meta ticket for:
-* [Release 2.2](https://github.com/jquery/esprima/issues/1161) (issue #1161)
-* [Release 2.3](https://github.com/jquery/esprima/issues/1189) (issue #1189)
+* [Release 2.7](https://github.com/jquery/esprima/issues/1346) (issue #1346)
+* [Release 2.6](https://github.com/jquery/esprima/issues/1308) (issue #1308)
 
 ## Prepare the source
 
@@ -34,8 +34,8 @@ npm run downstream
 Tag the code:
 ```
 git checkout master
-git tag -a 2.3.0 -m 'Version 2.3.0'
-git push upstream 2.3.0
+git tag -a 2.7.0 -m 'Version 2.7.0'
+git push upstream 2.7.0
 ```
 
 Publish to [npmjs](npmjs.org/package/esprima):
