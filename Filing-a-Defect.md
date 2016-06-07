@@ -24,7 +24,7 @@ An example of a defect report following this pattern:
 
 Reporting a defect like this gives the following benefits:
 
-  * Anyone can reproduce it without going through a lengthy discussion/code review on a pull request.
+  * Anyone can reproduce it without going through a pull request discussion.
   * If the defect is demonstrated again in the future, the corresponding issue is reopened.
 
-It is thus mandated that this workflow is followed, even if a pull request to fix the defect is readily available.
+It is thus mandated that this workflow is followed, even if a defect seems trivial and/or a pull request to fix the defect is readily available.
